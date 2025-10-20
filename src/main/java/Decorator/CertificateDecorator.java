@@ -1,4 +1,4 @@
-package org.example;
+package Decorator;
 
 public class CertificateDecorator extends CourseDecorator {
 

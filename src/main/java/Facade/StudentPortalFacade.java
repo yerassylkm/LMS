@@ -1,4 +1,6 @@
-package org.example;
+package Facade;
+
+import Decorator.Course;
 
 public class StudentPortalFacade {
 

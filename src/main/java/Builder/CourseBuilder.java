@@ -1,6 +1,8 @@
-package org.example;
+package Builder;
 
-class CourseBuilder {
+import Decorator.*;
+
+public class CourseBuilder {
     private Course course;
 
     public CourseBuilder(String type) {

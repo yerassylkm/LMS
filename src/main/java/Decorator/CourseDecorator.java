@@ -1,4 +1,4 @@
-package org.example;
+package Decorator;
 
 public abstract class CourseDecorator implements Course {
     protected Course decoratedCourse;
